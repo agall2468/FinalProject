@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Contact Us | Fancy Furnishings</title>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="css/styles.css">
+    <meta name="viewport" content="width=device-width, initial-scale1.0">
+    <link href="https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="images/icon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/icon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/icon.png">
+    <link rel="icon" sizes="192x192" href="images/icon.png">
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html"><img src="images/furnishings-logo.png" alt="Fancy Furnishings logo"></a>
+    </header>
+
+    <!-- Mobile nav -->
+    <nav class="mobile-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="products.html">Products</a>
+        <a href="featured.html">Featured Item</a>
+        <a href="contact.html">Contact Us</a>
+    </nav>
+
+    <nav class="tab-desk">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="featured.html">Featured Item</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <!-- Contact information -->
+            <h1>Contact us today to discuss a purchase of one of our products.</h1>
+            <br>
+            <h2>You can get in touch with us by:</h2>
+            <p class="mobile">Phone: <a href="tel:+18155550123">(815) 555-0123</a></p>
+            <p class="tab-desk">Phone: (815) 555-0123</p> 
+            <p>Email: <a href="mailto:contact@fancyfurniture.net" class="email-link">contact@fancyfurniture.net</a></p>   
+            <p>Or visit our location at 1234 Decor Street, Chicago, IL 12345</p>
+
+        <!-- Form -->
+        <div id="form">
+            <h2>Fill out the form below to get in contact with us:</h2>
+            <form class="form-grid">
+                <fieldset>
+                    <legend>Your Information</legend>
+                        <div class="form-line">
+                            <label for="yourName">Your Name:</label>
+                            <input type="text" name="yourName" id="yourName"/>
+                        </div>
+                        <div class="form-line">
+                            <label for="email">Email:</label>
+                            <input type="email" name="email" id="email"/>
+                        </div>
+                        <div class="form-line">
+                            <label for="email">Phone Number:</label>
+                            <input type="tel" name="phone" id="phone"/>
+                        </div>
+                </fieldset>
+                <fieldset>
+                    <legend>Reason for contacting us:</legend>
+                    <label for="first">I am interested in purchasing one of the products displayed on this site.</label>
+                    <input type="radio" id="first" name="contact" value="product"><br>
+                    <label for="second">I am interested in purchasing a custom-made product.</label>
+                    <input type="radio" id="second" name="contact" value="custom"><br>
+                    <label for="third">I have some other question about this business.</label>
+                    <input type="radio" id="third" name="contact" value="other"><br>
+                </fieldset>
+                <input type="submit" id="submit" value="Submit" class="btn">
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <div class="copyright">
+            <p>&copy; Copyright 2026. All Rights Reserved.</p>
+        </div>
+        <div class="social">
+            <a href="https://www.facebook.com" target="_blank">
+                <img src="images/facebook-logo.png" alt="Facebook logo">
+            </a>
+            <a href="https://www.twitter.com" target="_blank">
+                <img src="images/twitter-logo.png" alt="Twitter logo">
+            </a>
+        </div>
+
+        <p>Notice: This is not a real company, this web site was developed for a class project.</p>
+        <p>If you have any questions or comments, please contact the <a href="mailto:galla5@student.morainevalley.edu">Webmaster</a></p>
+        <br>
+        <p>Click <a href="project-papers.html">here</a> to view the required papers for the final project.</p>
+
+    </footer>
+
+</body>
+
+</html>

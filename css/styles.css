@@ -1,0 +1,402 @@
+/* CSS Reset */
+body, header, nav, main, footer, img, h1, h3, ul, figure, figcaption {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+body {
+    background-color: #d3dde0;
+}
+
+/* Mobile Viewport */
+
+.mobile, .mobile-nav {
+    display: block;
+}
+
+.tab-desk {
+    display: none;
+}
+
+/* Header */
+
+header img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Nav area */
+nav {
+    background-color: #263236;
+}
+
+.mobile-nav a {
+    color: white;
+    text-align: center;
+    font-size: 1.75em;
+    text-decoration: none;
+    padding: 3%;
+    display: block;
+    border-top: 2px solid #192124;
+    border-bottom: 2px solid #192124;
+}
+
+/* Main area */
+
+main {
+    padding: 3%;
+    /*font-family: "Lora", serif;*/
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+main p {
+    font-size: 1.5em;
+}
+
+main h1 {
+    font-weight: 800;
+}
+
+main h2 {
+    font-weight: 525;
+    font-size: 2em;
+}
+
+/* Classes and ids */
+
+#about {
+    /* Displays as block in mobile, flex in other viewports */
+    display: block;
+    align-items: center;
+    padding-left: 5%;
+    padding-right: 5%;
+    gap: 5%;
+}
+
+#about img {
+    width: 100%;
+    height: auto;
+}
+
+#welcome-audio {
+    text-align: center;
+    margin-top: 60px;
+}
+
+.welcome-content img {
+    display: none;
+}
+
+#welcome-links {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+#welcome-links a {
+    color: black;
+    text-align: center;
+    padding: 10px;
+    background-color: #b8c3c7;
+    font-size: 1.6em;
+    text-decoration: none;
+    font-weight: 500;
+    border: 2px solid #798386;
+}
+
+#welcome-links a:hover {
+    background-color: #798386;
+}
+
+#featured {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+#featured img {
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+}
+
+#featured h1, #featured h2, #featured p{
+    margin: 0;
+}
+
+#featured p {
+    max-width: 1500px;
+}
+
+.interested {
+    margin-top: 40px;
+    text-align: center;
+    font-size: 0.8em;
+}
+
+.grid {
+    display: grid;
+    grid-gap: 15px;
+}
+
+.grid h1 {
+    text-align: center;
+}
+
+figure {
+    background-color: #b8c3c7;
+    border: 4px solid #798386;
+    margin: 3% auto;
+    max-width: 350px;
+}
+
+figure img {
+    width: 100%;
+    height: auto;
+}
+
+figure h2 {
+    font-size: 1.5em;
+    font-weight: bold;
+    text-align: center;
+}
+
+figcaption {
+    padding: 2%;
+    font-size: 1.4em;
+}
+
+.interested a {
+    color: #3679e3;
+}
+
+.form-grid {
+    margin: auto;
+    font-size: 1.2em;
+}
+
+fieldset {
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+}
+
+fieldset label {
+    padding-top: 10px;
+}
+
+#papers {
+    text-align: center;
+}
+
+#papers h1 {
+    margin-top: 100px;
+    margin-bottom: 50px;
+}
+
+/* Footer area */
+
+footer {
+    text-align: center;
+    font-size: 0.85em;
+    background-color: #263236;
+    color: white;
+    padding-top: 1%;
+    padding-bottom: 1%;
+    padding-left: 0%;
+    padding-right: 0%;
+}
+
+footer a {
+    color: #3679e3;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: white;
+}
+
+/* Media Query for Tablet Viewport */
+@media screen and (min-width: 620px), print {
+
+    /* Show tab-desk, hide mobile */
+
+    .tab-desk {
+        display: block;
+    }
+
+    .mobile, .mobile-nav {
+        display: none;
+    }
+
+    /* Tablet Viewport Header and Nav areas */
+
+    header {
+        background-color: #263236;
+    }
+
+    header img {
+        width: 30%;
+        min-width: 450px;
+        height: auto;
+        margin: 0 auto;
+    }
+
+    /* Tablet/Desktop Nav area */
+
+    nav ul {
+        list-style-type: none;
+        text-align: center;
+    }
+
+    nav li {
+        display: inline-block;
+        font-size: 2em;
+        /*font-family: Geneva, Arial, sans-serif;*/
+        font-weight: bold;
+        border: 5px solid #192124;
+        margin: 5px;
+    }
+
+    nav li:hover {
+        background-color: #192124;
+    }
+
+    nav li a {
+        display: block;
+        color: white;
+        padding-top: 0.75em;
+        padding-bottom: 0.75em;
+        padding-left: 3em;
+        padding-right: 3em;
+        text-decoration: none;
+    }
+
+    /* Tablet Viewport Main, Classes, and IDs */
+
+    #about {
+        display: flex;
+        padding-left: 5%;
+        padding-right: 5%;
+        gap: 5%;
+    }
+
+    #about img {
+        width: 40%;
+        max-width: 600px;
+        height: auto;
+    }
+
+    #welcome-links {
+        padding-top: 30px;
+    }
+
+    #welcome-links a {
+        padding: 20px;
+        font-size: 1.8em;
+        border: 4px solid #798386;
+    }
+
+    #featured {
+        gap: 30px;
+    }
+
+    .grid h1 {
+        font-size: 2.5em;
+        margin-bottom: 20px;
+        grid-column: 1 / span 2;
+    }
+
+    figure {
+        border: 6px solid #798386;
+    }
+
+    .interested {
+        margin-top: 60px;
+    }
+
+    #form {
+        margin-top: 60px;
+    }
+
+    fieldset {
+        display: block;
+    }
+
+    fieldset label {
+        padding-top: 10px;
+    }
+}
+
+/* Media Query for Desktop Viewport */
+@media screen and (min-width: 1000px), print {
+
+    /* Desktop Viewport Main, Classes, and IDs */
+
+    #welcome {
+        text-align: center;
+    }
+
+    #welcome-links a {
+        color: black;
+        text-align: center;
+        padding: 20px;
+        background-color: #b8c3c7;
+        font-size: 1.8em;
+        text-decoration: none;
+        font-weight: 560;
+        border: 2px solid #798386;
+    }
+
+    .grid h1 {
+        grid-column: 1 / span 3;
+    }
+
+    .form-grid {
+        margin-top: 50px;
+    }
+}
+
+/* Media Query for Large Desktop Viewports */
+@media screen and (min-width: 1921px), print {
+
+    main {
+        padding: 5%;
+    }
+
+    .welcome-content {
+        display: flex;
+        align-items: center;
+        gap: 10%;
+        margin: 0 auto;
+    }
+
+    .welcome-content img {
+        display: block;
+        width: 50%;
+        max-width: 550px;
+        height: auto;
+    }
+
+    #about {
+        margin-left: 5%;
+        margin-right: 5%;
+    }
+
+    #featured h1, #featured h2 {
+        font-size: 2.5em;
+    }
+
+    .grid h1 {
+        grid-column: 1 / span 4;
+    }
+
+    .interested {
+        margin-top: 100px;
+    }
+}
